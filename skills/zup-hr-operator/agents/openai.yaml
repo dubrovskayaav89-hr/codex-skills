@@ -1,0 +1,4 @@
+interface:
+  display_name: "1С:ЗУП для кадровика"
+  short_description: "Операции и профессиональные сверки в ЗУП"
+  default_prompt: "Use -hr-operator to plan and verify this кадровую операцию в 1С:ЗУП."

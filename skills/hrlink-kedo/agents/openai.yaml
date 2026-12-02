@@ -1,0 +1,4 @@
+interface:
+  display_name: "HRlink и КЭДО"
+  short_description: "Маршруты, подписи и сверки кадрового ЭДО"
+  default_prompt: "Use -kedo to verify this HRlink document route and signing status."

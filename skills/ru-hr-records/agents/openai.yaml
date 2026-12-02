@@ -1,0 +1,4 @@
+interface:
+  display_name: "КДП России"
+  short_description: "Аудит и ведение кадровых документов РФ"
+  default_prompt: "Use -hr-records to audit this кадровый процесс and prepare a correction register."

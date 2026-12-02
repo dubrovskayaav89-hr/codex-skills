@@ -1,0 +1,4 @@
+interface:
+  display_name: "Кадровый комплаенс"
+  short_description: "Мониторинг изменений трудового права РФ"
+  default_prompt: "Use -compliance-monitor-ru to check current regulatory changes for this HR process."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Obsidian Second Brain"
+  short_description: "Фиксирует работу Codex в Obsidian"
+  default_prompt: "Use $obsidian-second-brain to record and maintain this project work in my Obsidian vault."
+policy:
+  allow_implicit_invocation: true

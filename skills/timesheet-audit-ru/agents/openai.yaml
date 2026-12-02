@@ -1,0 +1,4 @@
+interface:
+  display_name: "Табели и графики"
+  short_description: "Проверка табелей и рабочего времени"
+  default_prompt: "Use -audit-ru to audit this табель before payroll transfer."

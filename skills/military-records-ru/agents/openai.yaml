@@ -1,0 +1,4 @@
+interface:
+  display_name: "Воинский учёт РФ"
+  short_description: "Аудит и контроль воинского учёта"
+  default_prompt: "Use -records-ru to audit this воинский учёт task against current rules."

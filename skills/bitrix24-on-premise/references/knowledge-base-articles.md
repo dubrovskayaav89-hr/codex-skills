@@ -12,6 +12,12 @@ First identify the editor. The built-in Bitrix24 knowledge base and a Marketplac
 - For a long conceptual article, a generated illustration can explain a sequence or relationship. Use an original neutral brief without private screenshots or production data. Label the image as an illustration. Use a real screenshot for factual interface details. Upload media to the approved internal store and reopen to check rendering and reader access.
 - Describe what to do when a check fails, who receives the exception, and what permits work to resume. Preserve approved wording, conditions, names and edition when adapting an existing controlled document.
 
+## Check tables after transfer into WikiAir
+
+- After saving and reopening the draft in the visual editor, compare table row counts and cell contents against the source. A table element with only its header can still exist while body cells and standalone vertical bars appear as paragraphs.
+- If that happens, use the editor's **Разметка Markdown** mode. Rebuild only the affected table blocks using the [YFM multiline table syntax](https://diplodoc.com/docs/en/syntax/tables/multiline). Keep each simple row on a single line, surrounded by double vertical bars, with a single vertical bar between cells. Check both columns and every row in preview before saving. Preserve article text, links, images, captions, and settings.
+- Reopen in the visual editor and confirm every table row and cell survived, no standalone separators remain, and the draft is still unpublished when publication is outside the task.
+
 ## Save, approve and publish
 
 1. Search for the code and title before creation, check the folder path and inspect any existing draft. After a timeout, look up the same object before retrying.

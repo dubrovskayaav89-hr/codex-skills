@@ -18,6 +18,13 @@ First identify the editor. The built-in Bitrix24 knowledge base and a Marketplac
 - If that happens, use the editor's **Разметка Markdown** mode. Rebuild only the affected table blocks using the [YFM multiline table syntax](https://diplodoc.com/docs/en/syntax/tables/multiline). Keep each simple row on a single line, surrounded by double vertical bars, with a single vertical bar between cells. Check both columns and every row in preview before saving. Preserve article text, links, images, captions, and settings.
 - Reopen in the visual editor and confirm every table row and cell survived, no standalone separators remain, and the draft is still unpublished when publication is outside the task.
 
+## Check HTML blocks and images in WikiAir
+
+- Use the editor's HTML block for layout. In markup mode the block starts with `::: html` and ends with `:::`. Check supported styles and rendering in the installed editor. [WikiAir editor features](https://a1ert.ru/app/wikiair/) and [HTML block syntax](https://yandex.com.tr/support/tracker/en/wysiwyg/html-block).
+- Insert internal attachments with the editor's Image control beside the HTML blocks. If an attachment URL works in a native image but fails inside HTML, keep the native image and its caption in the article. Keep the editable HTML and source images for future changes. Avoid copying temporary authenticated download URLs from the rendered page into the source.
+- If browser automation cannot use the file chooser, try dropping the local file onto the intended paragraph in the visual editor. Check that WikiAir created an attachment and that the image is in the right place before saving.
+- Save and reopen the draft. Check the layout and confirm that every expected image finishes loading beside its matching step and caption. In browser checks, use a positive image width after loading as evidence, then check the displayed size and order. Repeat in the reader view when available.
+
 ## Save, approve and publish
 
 1. Search for the code and title before creation, check the folder path and inspect any existing draft. After a timeout, look up the same object before retrying.

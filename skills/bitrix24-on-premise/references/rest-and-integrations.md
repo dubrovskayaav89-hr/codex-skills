@@ -43,6 +43,15 @@ Grant the smallest scopes and use a dedicated integration identity when
 appropriate. Rotate compromised webhooks/tokens and audit their usage. Never
 log full authorization headers, webhook URLs, refresh tokens, or cookies.
 
+For a remote portal, distinguish connection health from access to the requested
+feature. A successful profile call shows the credential works. A granted module
+scope shows the application was allowed to request that module. Verify actual
+access with a minimal, authorized read for each requested feature. Record pass,
+denial, or untested per method without logging business data. If a feature still
+denies access after its scope is confirmed, verify the acting user's rights or
+the feature's availability before requesting broader scopes. Do not report a
+successful read as evidence of write access.
+
 ## Request discipline
 
 - Use HTTPS and validate TLS.

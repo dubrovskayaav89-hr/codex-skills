@@ -29,6 +29,15 @@ Read [references/vault-protocol.md](references/vault-protocol.md) before the fir
 - Before finishing a substantive turn, reconcile the session and project notes so `current_stage`, `status`, `next_action`, completed plan items, errors, verification, and `updated` reflect reality.
 - If a vault write fails, continue the user's primary task when safe and report the logging failure in the final response. Never claim the vault was updated unless the files were actually written.
 
+## Completion checks
+
+Before reporting that logging is complete, reread the session and the matching
+project after the final write. Verify that the session's status, plan and next
+action reflect the actual outcome, and that the project links to that session.
+When edits used a fallback, verify the same files under the configured vault path.
+A tool response confirming a write is evidence of the operation; use the
+reread to verify the resulting content.
+
 ## Scope decisions
 
 - A new user goal within an existing project normally gets a new session note linked to the same project.
